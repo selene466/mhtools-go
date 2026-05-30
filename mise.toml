@@ -1,0 +1,7 @@
+[tools]
+go = "1.26.3"
+
+[tasks]
+build = { run = "go build -o ./build/mhtools" }
+install = { run = "go install" }
+uninstall = { run = "go clean" }
